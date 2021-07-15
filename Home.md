@@ -11,12 +11,24 @@ The original idea discussed was to capture errors code thrown by server-side and
 The author would prefer some cryptic error codes being communicated between servers and clients, to prevent inferential disclosure and security breach. However the structure of R packages may bring some barriers to achieve this goal. She has explored the use of share error code and messages using data files, but without any success.
 
 # Functions 
-The package has some functions that wrap DSI equivalent. For that reason, backward compliancy has been strongly considered and future development can benefit from the advantageous features of those functions.
+The client-side package has some functions that wrap DSI equivalent. For that reason, backward compliancy has been strongly considered and future development can benefit from the advantageous features of those functions.
 
 ## ds.aggregate 
-Wraps DSI::datashield.aggregate function and DSI::datashield.error to capture both client-side and server-side errors.
+This function wraps DSI::datashield.aggregate function and DSI::datashield.error to capture both client-side and server-side errors.
 
+## ds.assign.value, ds.exists.on.server, ds.remove.variable
+The functions DSI::datashield.assign and DSI::datashield.error are wrapped by ds.assign.value. In addition, a valid R data type must be specified to create the variable. Some checks are made after a function has been called. The R data type must match the data type of the function executed or expression passed as a parameter.
 
+The function ds.exists.on.server and ds.remove.variable either (1) check the existence or (2) remove a server variable for a specific data type.
+
+## ds.error 
+This function centrally capture the client and server side error. Until the recent changes made to OpalR, the server-side error was capture adequately. It has yet to adapt to the changes and those would need to be implemented, once the functions are integrated in the DSI package.
+
+## ds.warning
+This function has yet to be fully implemented and future work needs to be made.
+
+## ds.login, ds.logout, ds.build.login.data.frame, and ds.build.login.data.resources
+These functions should bring some complementary helpful validation to data analysts and developers. Some messages should help providing the appropriate information, so that issues can be overcome more independently by DataSHIELD analysts and developers. This function is a response to a user-interaction exploration made in July-August 2020.
  
 
 
