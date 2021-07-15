@@ -7,7 +7,6 @@ Additionally, DataSHIELD analysts and developers are given the opportunity to de
 ## Error catching 
 The original idea discussed was to capture errors code thrown by server-side and client-side functions. Then, a central mechanism to manage "analyst-friendly" error messages would display an appropriate message. A function referred as "ds.error" would use again OpalR and the function "DSI::datashield.error", to match the error code to the message. It was only feasible for one package. So, the author will compromise, at the moment, as more textual message included in the code. 
 
-
 The author would prefer some cryptic error codes being communicated between servers and clients, to prevent inferential disclosure and security breach. However the structure of R packages may bring some barriers to achieve this goal. She has explored the use of share error code and messages using data files, but without any success.
 
 # Functions 
@@ -30,6 +29,7 @@ This function has yet to be fully implemented and future work needs to be made.
 ## ds.login, ds.logout, ds.build.login.data.frame, and ds.build.login.data.resources
 These functions should bring some complementary helpful validation to data analysts and developers. Some messages should help providing the appropriate information, so that issues can be overcome more independently by DataSHIELD analysts and developers. This function is a response to a user-interaction exploration made in July-August 2020.
  
+
 
 
 
