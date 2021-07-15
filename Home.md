@@ -6,4 +6,6 @@ This R package initially was created to verify how the changes made to opalR, RC
 The original idea discussed was to capture errors code thrown by server-side and client-side functions. Then, a central mechanism to manage "analyst-friendly" error messages would display an appropriate message. A function referred as "ds.error" would use again OpalR and the function "DSI::datashield.error", to match the error code to the message. It was only feasible for one package. So, the author will compromise, at the moment, as more textual message included in the code. However, the author would prefer some cryptic error code being communicated between servers and client, to prevent inferential disclosure and security breach. 
 
 
+
+
  
